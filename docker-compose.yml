@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - APP_PASSWORD=please-change-me
+      - DATABASE_URL=file:./dev.db

@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "portfolio_id": "portfolio_001",
+    "snapshot_as_of": "2026-02-11",
+    "base_currency": "EUR",
+    "privacy": {
+      "contains_personal_name": false,
+      "contains_residence_info": false
+    },
+    "data_quality": {
+      "totals_for_equities_cash": "approx",
+      "crypto_value_eur": "not_provided",
+      "equities_positions_detail_as_of": "2025-05-05"
+    }
+  },
+  "totals": {
+    "asset_class_totals_eur": {
+      "real_estate_market_value_eur": 3115000,
+      "equities_etfs_total_eur_approx": 285000,
+      "cash_total_eur_approx": 300000,
+      "crypto_total_eur": null
+    },
+    "assets_total_eur_ex_crypto": 3700000,
+    "liabilities_total_eur_known": 1828000,
+    "net_worth_eur_estimated_ex_crypto": 1872000,
+    "net_worth_eur_marker": 1700000,
+    "net_worth_eur_marker": 1700000,
+    "marker_as_of": "2026-01-01",
+    "notes": [
+      "net_worth_eur_marker ist ein Merker (nicht automatisch konsistent mit aktuellen Einzelwert-Updates).",
+      "liabilities_total_eur_known enthält nur die erfassten Immobilien-Darlehen; sonstige Verbindlichkeiten sind nicht enthalten."
+    ]
+  },
+  "assets": {
+    "cash": [
+      {
+        "account_id": "cash_total",
+        "label": "Cash gesamt",
+        "value_eur": 300000,
+        "as_of": "2026-02-11",
+        "confidence": "approx"
+      }
+    ],
+    "equities_etfs": {
+      "total_value_eur_approx": 285000,
+      "as_of": "2026-02-11",
+      "confidence": "approx",
+      "positions": [
+        {
+          "symbol_or_name": "iShares Core S&P 500 ETF",
+          "shares": 98,
+          "market_value_eur": 52061,
+          "as_of": "2025-05-05"
+        },
+        {
+          "symbol_or_name": "Amazon",
+          "shares": 126,
+          "market_value_eur": 20961,
+          "as_of": "2025-05-05"
+        },
+        {
+          "symbol_or_name": "Alphabet A",
+          "shares": 80,
+          "market_value_eur": 11531,
+          "as_of": "2025-05-05"
+        },
+        {
+          "symbol_or_name": "Microsoft",
+          "shares": 30,
+          "market_value_eur": 11445,
+          "as_of": "2025-05-05"
+        },
+        {
+          "symbol_or_name": "Alibaba",
+          "shares": 100,
+          "market_value_eur": 11200,
+          "as_of": "2025-05-05"
+        },
+        {
+          "symbol_or_name": "iShares MSCI India ETF",
+          "shares": 1285.885,
+          "market_value_eur": 11022,
+          "as_of": "2025-05-05"
+        },
+        {
+          "symbol_or_name": "Netflix",
+          "shares": 6,
+          "market_value_eur": 5989,
+          "as_of": "2025-05-05"
+        },
+        {
+          "symbol_or_name": "QQQ ETF",
+          "shares": null,
+          "market_value_eur": 122000,
+          "as_of": "2025-05-05",
+          "note": "Wertstand laut Angabe; Stückzahl nicht erfasst"
+        }
+      ],
+      "other_unattributed_value_eur": 38791,
+      "other_unattributed_note": "Differenz zwischen Gesamtwert (approx) und letzter erfasster Positionsliste (2025-05-05)."
+    },
+    "crypto": {
+      "holdings": [
+        {
+          "asset": "BTC",
+          "amount": 1
+        },
+        {
+          "asset": "ETH",
+          "amount": 15
+        }
+      ],
+      "value_eur": null,
+      "as_of": "2026-02-11",
+      "pricing_note": "Wert kann im Dashboard über externe Preisfeeds berechnet werden."
+    },
+    "real_estate": {
+      "portfolio_market_value_eur": 3115000,
+      "portfolio_debt_eur": 1828000,
+      "portfolio_equity_eur": 1287000,
+      "as_of": "2026-02-11",
+      "properties": [
+        {
+          "property_id": "cms_13",
+          "label": "CMS 13",
+          "market_value_eur": 575000,
+          "rent_cold_eur_per_month": 2170,
+          "units": 3,
+          "ownership_share_pct": 100,
+          "debt_balance_eur": 368000,
+          "interest_rate_pct": 3.5,
+          "annuity_eur_per_month": null,
+          "as_of": "2025-08-17",
+          "confidence": "good_mixed_sources"
+        },
+        {
+          "property_id": "cms_17",
+          "label": "CMS 17",
+          "market_value_eur": 630000,
+          "rent_cold_eur_per_month": 2270,
+          "units": 2,
+          "ownership_share_pct": 100,
+          "debt_balance_eur": 500000,
+          "interest_rate_pct": 3.95,
+          "annuity_eur_per_month": 2300,
+          "as_of": "2026-02-11",
+          "confidence": "good_user_update"
+        },
+        {
+          "property_id": "drosselweg_9",
+          "label": "Drosselweg 9",
+          "market_value_eur": 325000,
+          "rent_cold_eur_per_month": 1600,
+          "units": 2,
+          "ownership_share_pct": 100,
+          "debt_balance_eur": 240000,
+          "interest_rate_pct": 1.25,
+          "annuity_eur_per_month": null,
+          "as_of": "2026-02-11",
+          "confidence": "good_user_update"
+        },
+        {
+          "property_id": "pannenberg_77",
+          "label": "Pannenberg 77",
+          "market_value_eur": 1000000,
+          "rent_cold_eur_per_month": 2350,
+          "units": 2,
+          "ownership_share_pct": 100,
+          "debt_balance_eur": 600000,
+          "interest_rate_pct": 0.95,
+          "annuity_eur_per_month": null,
+          "occupancy": "unknown",
+          "as_of": "2026-02-11",
+          "confidence": "good_user_update"
+        },
+        {
+          "property_id": "albusweg_17_share",
+          "label": "Albusweg 17 (50% Anteil)",
+          "market_value_eur": 235000,
+          "rent_cold_eur_per_month": 925,
+          "units": null,
+          "ownership_share_pct": 50,
+          "debt_balance_eur": 120000,
+          "interest_rate_pct": 2.7,
+          "tilgung_pct": 2.0,
+          "annuity_eur_per_month": null,
+          "as_of": "2025-05-27",
+          "confidence": "good"
+        },
+        {
+          "property_id": "rodenkirchen_penthouse",
+          "label": "Rodenkirchen Penthouse",
+          "market_value_eur": 350000,
+          "rent_cold_eur_per_month": 1140,
+          "units": 1,
+          "ownership_share_pct": 100,
+          "debt_balance_eur": 0,
+          "interest_rate_pct": null,
+          "annuity_eur_per_month": null,
+          "as_of": "2026-02-11",
+          "confidence": "good_user_update"
+        }
+      ]
+    }
+  },
+  "liabilities": {
+    "loans": [
+      {
+        "loan_id": "loan_cms_13",
+        "linked_property_id": "cms_13",
+        "balance_eur": 368000,
+        "interest_rate_pct": 3.5,
+        "as_of": "2025-08-17",
+        "confidence": "good"
+      },
+      {
+        "loan_id": "loan_cms_17",
+        "linked_property_id": "cms_17",
+        "balance_eur": 500000,
+        "interest_rate_pct": 3.95,
+        "annuity_eur_per_month": 2300,
+        "as_of": "2025-08-17",
+        "confidence": "good"
+      },
+      {
+        "loan_id": "loan_drosselweg_9",
+        "linked_property_id": "drosselweg_9",
+        "balance_eur": 240000,
+        "interest_rate_pct": 1.25,
+        "as_of": "2025-08-17",
+        "confidence": "approx"
+      },
+      {
+        "loan_id": "loan_pannenberg_77",
+        "linked_property_id": "pannenberg_77",
+        "balance_eur": 600000,
+        "interest_rate_pct": 0.95,
+        "as_of": "2025-08-17",
+        "confidence": "approx"
+      },
+      {
+        "loan_id": "loan_albusweg_17",
+        "linked_property_id": "albusweg_17_share",
+        "balance_eur": 120000,
+        "interest_rate_pct": 2.7,
+        "tilgung_pct": 2.0,
+        "as_of": "2025-05-27",
+        "confidence": "good"
+      },
+      {
+        "loan_id": "private_loan_uncle",
+        "linked_property_id": "rodenkirchen_penthouse",
+        "balance_eur": 0,
+        "interest_rate_pct": 2.5,
+        "status": "closed_or_not_applicable",
+        "as_of": "2026-02-11",
+        "confidence": "user_stated_no_loan_currently",
+        "note": "Historisch erwähnt: 60k privat; aktuell: kein Darlehen."
+      }
+    ]
+  },
+  "cashflow": {
+    "rental_income_cold_eur_per_month_sum": 10455,
+    "as_of": "2026-02-11",
+    "notes": [
+      "Summe Kaltmieten über alle Objekte/Anteile gemäß erfasster Werte."
+    ]
+  }
+}

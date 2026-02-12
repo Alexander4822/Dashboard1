@@ -1,0 +1,113 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Portfolio {
+  id              String   @id
+  baseCurrency    String
+  snapshotAsOf    DateTime
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  cashAccounts    CashAccount[]
+  equityPositions EquityPosition[]
+  cryptoHoldings  CryptoHolding[]
+  properties      Property[]
+  loans           Loan[]
+}
+
+model CashAccount {
+  id          String   @id
+  portfolioId String
+  label       String
+  valueEur    Float
+  asOf        DateTime
+  confidence  String?
+  portfolio   Portfolio @relation(fields: [portfolioId], references: [id], onDelete: Cascade)
+}
+
+model EquityPosition {
+  id              String   @id
+  portfolioId     String
+  name            String
+  ticker          String?
+  shares          Float?
+  manualValueEur  Float?
+  asOf            DateTime
+  note            String?
+  source          String?
+  isManualValue   Boolean  @default(false)
+  portfolio       Portfolio @relation(fields: [portfolioId], references: [id], onDelete: Cascade)
+}
+
+model TickerMapping {
+  name            String @id
+  ticker          String
+  source          String
+  updatedAt       DateTime @updatedAt
+}
+
+model CryptoHolding {
+  id              String @id
+  portfolioId     String
+  asset           String
+  amount          Float
+  asOf            DateTime
+  portfolio       Portfolio @relation(fields: [portfolioId], references: [id], onDelete: Cascade)
+}
+
+model Property {
+  id              String @id
+  portfolioId     String
+  label           String
+  baselineValueEur Float
+  baselineMonth   String
+  segment         String
+  debtBalanceEur  Float
+  rentColdEurPerMonth Float?
+  ownershipSharePct Float?
+  asOf            DateTime
+  portfolio       Portfolio @relation(fields: [portfolioId], references: [id], onDelete: Cascade)
+}
+
+model Loan {
+  id              String @id
+  portfolioId     String
+  propertyId      String?
+  balanceEur      Float
+  interestRatePct Float?
+  annuityEurPerMonth Float?
+  tilgungPct      Float?
+  asOf            DateTime
+  status          String?
+  note            String?
+  portfolio       Portfolio @relation(fields: [portfolioId], references: [id], onDelete: Cascade)
+}
+
+model EpxIndex {
+  id            Int @id @default(autoincrement())
+  month         String
+  segment       String
+  value         Float
+  createdAt     DateTime @default(now())
+
+  @@unique([month, segment])
+}
+
+model PriceCache {
+  key           String @id
+  payload       String
+  expiresAt     DateTime
+  updatedAt     DateTime @updatedAt
+}
+
+model NetWorthSnapshot {
+  date          String @id
+  grossAssetsEur Float
+  liabilitiesEur Float
+  netWorthEur   Float
+}
